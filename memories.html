@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Beautiful Memories ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="memories-page">
+
+    <main class="memories-container">
+
+        <h1>Our Beautiful Memories ❤️</h1>
+
+        <p class="memories-subtitle">
+            Some moments deserve to stay forever...
+        </p>
+
+        <div class="memory-card">
+
+            <!-- Photo Counter -->
+
+            <div class="photo-counter" id="photoCounter">
+                1 / 4
+            </div>
+
+            <!-- Photo -->
+
+            <div class="photo-frame">
+
+                <img src="L D 1 .jpeg"
+                     id="memoryImage"
+                     alt="Our Beautiful Memory">
+
+            </div>
+
+            <!-- Personalized Quote -->
+
+            <div class="quote-container">
+
+                <span class="quote-symbol">❝</span>
+
+                <p id="memoryQuote">
+                    Some moments may be small, but the
+                    memories they create last forever.
+                </p>
+
+                <span class="quote-symbol">❞</span>
+
+            </div>
+
+            <!-- Navigation Buttons -->
+
+            <div class="memory-buttons">
+
+                <button class="secondary-button"
+                        id="prevBtn"
+                        onclick="previousMemory()">
+                    ← Previous
+                </button>
+
+                <button class="primary-button"
+                        id="nextBtn"
+                        onclick="nextMemory()">
+                    Next →
+                </button>
+
+            </div>
+
+        </div>
+
+        <p class="memory-footer">
+            Every picture has a beautiful story. ♡
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Few Questions For You ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="questions-page">
+
+    <main class="questions-container">
+
+        <div class="question-card">
+
+            <!-- QUESTION 1 -->
+
+            <div class="question" id="question1">
+
+                <h3>Question 1 of 3</h3>
+
+                <div class="question-emoji">🥺</div>
+
+                <h1>Are you still angry with me?</h1>
+
+                <div class="options">
+
+                    <button onclick="checkAnswer(this, 1, false)">
+                        Yes, a little 😒
+                    </button>
+
+                    <button onclick="checkAnswer(this, 1, false)">
+                        No, it's okay 😊
+                    </button>
+
+                    <button onclick="checkAnswer(this, 1, true)">
+                        Already Forgiven ❤️
+                    </button>
+
+                </div>
+
+                <p class="answer-message"
+                   id="message1"
+                   aria-live="polite">
+                </p>
+
+            </div>
+
+
+            <!-- QUESTION 2 -->
+
+            <div class="question" id="question2" hidden>
+
+                <h3>Question 2 of 3</h3>
+
+                <div class="question-emoji">🤔</div>
+
+                <h1>What makes our friendship special?</h1>
+
+                <div class="options">
+
+                    <button onclick="checkAnswer(this, 2, false)">
+                        Our Silly Conversations 😂
+                    </button>
+
+                    <button onclick="checkAnswer(this, 2, false)">
+                        Our Beautiful Memories 📸
+                    </button>
+
+                    <button onclick="checkAnswer(this, 2, true)">
+                        Everything ❤️
+                    </button>
+
+                </div>
+
+                <p class="answer-message"
+                   id="message2"
+                   aria-live="polite">
+                </p>
+
+            </div>
+
+
+            <!-- QUESTION 3 -->
+
+            <div class="question" id="question3" hidden>
+
+                <h3>Question 3 of 3</h3>
+
+                <div class="question-emoji">🤩</div>
+
+                <h1>Are you ready for a little surprise?</h1>
+
+                <div class="options">
+
+                    <button onclick="checkAnswer(this, 3, true)">
+                        Yes, Of Course 😍
+                    </button>
+
+                    <button onclick="checkAnswer(this, 3, true)">
+                        Super Excited 🥳
+                    </button>
+
+                    <button onclick="checkAnswer(this, 3, true)">
+                        Show Me Quickly 🙈
+                    </button>
+
+                </div>
+
+                <p class="answer-message"
+                   id="message3"
+                   aria-live="polite">
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
